@@ -32,3 +32,6 @@ tsconfig.tsbuildinfo
 # Local tooling and Convex local backend data
 .claude/
 .convex/
+.agents/
+skills-lock.json
+convex/_generated/ai/
